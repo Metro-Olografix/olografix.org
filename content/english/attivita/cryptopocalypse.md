@@ -1,7 +1,7 @@
 ---
 title: "Cryptopocalypse"
 subtitle: "The NSA, the Riemann hypothesis and how close we are to the cryptographic apocalypse. With Quequero."
-date: "2026-12-10T15:30:00"
+date: "2026-12-10T19:00:00"
 recurring: false
 locations:
   - name: "Metro Olografix Headquarters - Viale Marconi 278/1, Pescara"
@@ -31,6 +31,6 @@ The meeting takes place simultaneously at both locations (in Italian):
 
 ### Flyer
 
-[![Flyer for the meeting (in Italian), with a QR code and the words DON'T PANIC in halftone](/images/opt/cryptopocalypse-volantino-1280.webp)](/images/cryptopocalypse-volantino.png)
+[![Flyer for the meeting (in Italian), with the words DON'T PANIC in halftone](/images/opt/cryptopocalypse-volantino-1280.webp)](/images/cryptopocalypse-volantino.png)
 
 Download the [high-resolution flyer](/images/cryptopocalypse-volantino.png) to print and share it.

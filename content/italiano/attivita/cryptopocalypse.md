@@ -1,7 +1,7 @@
 ---
 title: "Cryptopocalypse"
 subtitle: "La NSA, l'ipotesi di Riemann e quanto manca all'apocalisse crittografica. Con Quequero."
-date: "2026-12-10T15:30:00"
+date: "2026-12-10T19:00:00"
 recurring: false
 locations:
   - name: "Sede Metro Olografix - Viale Marconi 278/1, Pescara"
@@ -31,6 +31,6 @@ L'incontro si tiene in contemporanea in entrambe le sedi:
 
 ### Volantino
 
-[![Volantino dell'incontro, con un QR code e la scritta DON'T PANIC a retino](/images/opt/cryptopocalypse-volantino-1280.webp)](/images/cryptopocalypse-volantino.png)
+[![Volantino dell'incontro, con la scritta DON'T PANIC a retino](/images/opt/cryptopocalypse-volantino-1280.webp)](/images/cryptopocalypse-volantino.png)
 
 Scarica il [volantino in alta risoluzione](/images/cryptopocalypse-volantino.png) per stamparlo e diffonderlo.

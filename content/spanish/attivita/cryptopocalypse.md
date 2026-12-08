@@ -1,7 +1,7 @@
 ---
 title: "Cryptopocalypse"
 subtitle: "La NSA, la hipótesis de Riemann y cuánto falta para el apocalipsis criptográfico. Con Quequero."
-date: "2026-12-10T15:30:00"
+date: "2026-12-10T19:00:00"
 recurring: false
 locations:
   - name: "Sede Metro Olografix - Viale Marconi 278/1, Pescara"
@@ -31,6 +31,6 @@ El encuentro se celebra simultáneamente en ambas sedes (en italiano):
 
 ### Folleto
 
-[![Folleto del encuentro (en italiano), con un código QR y las palabras DON'T PANIC en trama](/images/opt/cryptopocalypse-volantino-1280.webp)](/images/cryptopocalypse-volantino.png)
+[![Folleto del encuentro (en italiano), con las palabras DON'T PANIC en trama](/images/opt/cryptopocalypse-volantino-1280.webp)](/images/cryptopocalypse-volantino.png)
 
 Descarga el [folleto en alta resolución](/images/cryptopocalypse-volantino.png) para imprimirlo y difundirlo.
