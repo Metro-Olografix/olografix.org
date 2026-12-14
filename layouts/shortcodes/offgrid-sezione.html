@@ -1,0 +1,41 @@
+{{- /*
+  Abruzzo Off-Grid: the schematic section of the region, from L'Aquila to the Adriatic, with the two radio nodes
+  that are on air. It is the drawing that opens offgrid.olografix.org, here as a static inline SVG so that it takes
+  the page's own font and colour tokens.
+
+  Use it in the project page of each language, with the two texts in that language:
+    offgrid-sezione alt="what the drawing shows, for screen readers" caption="the visible caption" sea="Adriatic"
+  "sea" is the label on the water and defaults to the Italian name.
+
+  Green is the live-status LED of DESIGN.md: it marks the nodes that are on air and nothing else.
+*/ -}}
+<figure>
+  <svg viewBox="0 0 560 320" role="img" aria-label="{{ .Get "alt" }}">
+    <defs>
+      <pattern id="ogs-terra" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><line y2="7" style="stroke:var(--w,#fff)" stroke-opacity=".24"/></pattern>
+      <pattern id="ogs-ombra" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-64)"><line y2="6" style="stroke:var(--w,#fff)" stroke-opacity=".32"/></pattern>
+    </defs>
+    <polygon points="0,160 9,164.5 19,161.9 28,169.6 35.8,177.9 44.8,183.7 56,187.2 67.2,185.9 78.4,188.2 92.4,186.9 106.4,188.8 120.4,187.5 128.8,186.2 137.2,181.8 145.6,177.9 152.3,167.7 160.2,165.1 165.8,153 173.6,155.5 180.3,139.5 187,128.6 192.1,131.2 198.2,111.4 205,101.1 210,104.3 214.5,83.2 219.5,71.7 224,75.5 228.5,57 233,48 236.9,51.8 240.8,38.4 244.7,45.4 248.6,43.5 253.1,62.1 258.2,69.8 262.6,65.9 267.7,88.3 273.8,97.3 278.9,94.1 284.5,115.8 291.2,130.6 296.8,126.7 303.5,149.8 311.4,164.5 318.1,161.3 324.8,177.9 333.8,188.2 341.6,185.6 350.6,199.7 360.6,203.5 369.6,201.6 380.8,212.5 392,215.7 401,213.8 412.2,222.1 424.5,225.3 433.4,224 441.3,229.8 448,232.3 462,233.3 476,236.8 476,236.8 520.8,260.8 560,275.2 560,320 0,320" fill="url(#ogs-terra)"/>
+    <polygon points="240.8,38.4 244.7,45.4 248.6,43.5 253.1,62.1 258.2,69.8 262.6,65.9 267.7,88.3 273.8,97.3 278.9,94.1 284.5,115.8 291.2,130.6 296.8,126.7 303.5,149.8 311.4,164.5 318.1,161.3 324.8,177.9 333.8,188.2 268.8,188.2" fill="url(#ogs-ombra)"/>
+    <g fill="none" style="stroke:var(--w,#fff)">
+      <polyline points="476,236.8 520.8,260.8 560,275.2" stroke-opacity=".62"/>
+      <path d="M476.0 236.8H560"/>
+      <path d="M501.2 247.0H560M526.4 257.3H560" stroke-opacity=".46" stroke-dasharray="9 6"/>
+      <polyline points="0,160 9,164.5 19,161.9 28,169.6 35.8,177.9 44.8,183.7 56,187.2 67.2,185.9 78.4,188.2 92.4,186.9 106.4,188.8 120.4,187.5 128.8,186.2 137.2,181.8 145.6,177.9 152.3,167.7 160.2,165.1 165.8,153 173.6,155.5 180.3,139.5 187,128.6 192.1,131.2 198.2,111.4 205,101.1 210,104.3 214.5,83.2 219.5,71.7 224,75.5 228.5,57 233,48 236.9,51.8 240.8,38.4 244.7,45.4 248.6,43.5 253.1,62.1 258.2,69.8 262.6,65.9 267.7,88.3 273.8,97.3 278.9,94.1 284.5,115.8 291.2,130.6 296.8,126.7 303.5,149.8 311.4,164.5 318.1,161.3 324.8,177.9 333.8,188.2 341.6,185.6 350.6,199.7 360.6,203.5 369.6,201.6 380.8,212.5 392,215.7 401,213.8 412.2,222.1 424.5,225.3 433.4,224 441.3,229.8 448,232.3 462,233.3 476,236.8" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M78.4 188.2V142.2M448.0 232.3V186.3"/>
+    </g>
+    <g fill="none" style="stroke:var(--green,#22c55e)"><path d="M59.4 142.2A19 19 0 0 1 97.4 142.2" stroke-opacity=".95"/><path d="M43.4 142.2A35 35 0 0 1 113.4 142.2" stroke-opacity=".6"/><path d="M26.4 142.2A52 52 0 0 1 130.4 142.2" stroke-opacity=".34"/><path d="M429 186.3A19 19 0 0 1 467 186.3" stroke-opacity=".95"/><path d="M413 186.3A35 35 0 0 1 483 186.3" stroke-opacity=".6"/><path d="M396 186.3A52 52 0 0 1 500 186.3" stroke-opacity=".34"/></g>
+    <g style="fill:var(--green,#22c55e)"><circle cx="78.4" cy="142.2" r="5"/><circle cx="448.0" cy="186.3" r="5"/></g>
+    <g style="fill:var(--w,#fff)" font-size="21" font-weight="600" text-anchor="middle">
+      <text x="78.4" y="80.19999999999999">L'Aquila</text>
+      <text x="448.0" y="124.30000000000001">Pescara</text>
+    </g>
+    <g style="fill:var(--w3,rgba(255,255,255,.62))" font-size="16">
+      <text x="256.8" y="32.4">Gran Sasso</text>
+      <text x="554" y="227.8" text-anchor="end">{{ .Get "sea" | default "Adriatico" }}</text>
+    </g>
+  </svg>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>
