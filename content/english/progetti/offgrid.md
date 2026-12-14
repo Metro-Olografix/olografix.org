@@ -2,6 +2,7 @@
 title: "Abruzzo Off-Grid"
 subtitle: "Off-grid communications for resilient communities"
 date: 2026-01-01
+footerUrl: "https://offgrid.olografix.org/"
 ---
 
 <!-- FM:Snippet:Start data:{"id":"Positioned image","fields":[{"name":"mediaUrl","value":"/images/opt/lora-1280.webp"},{"name":"alt","value":"An antenna on a pole with a small radio device, on a rooftop with the sea and clouds in the background"},{"name":"positionClass","value":"w-full mb-4 md:float-right md:w-auto md:ml-4"},{"name":"sizeClass","value":"md:w-48"}]} -->
@@ -14,7 +15,9 @@ LoRA (Long Range) is a low-power radio technology that can transmit text message
 
 Metro Olografix is building an experimental LoRA network in Abruzzo, starting from the Pescara-Chieti area. The project is born from the same spirit that in the 1990s led us to build the first BBSes and the first community Internet networks in the region: the conviction that communities should be able to communicate independently, and that the best way to understand a technology is to get your hands on it.
 
-The network uses the open-source Meshtastic protocol and currently has several active nodes between Pescara, Chieti, and the Adriatic coast, with tests underway toward inland areas. In parallel, we are exploring Reticulum, a next-generation protocol with native encryption, as a possible future evolution.
+The network uses the open-source Meshtastic protocol and currently has several active nodes between Pescara, Chieti, and the Adriatic coast, with tests underway toward inland areas.
+
+Alongside it, a Reticulum network is growing. Reticulum is a protocol with native encryption, and the network is already open over radio in Pescara and L'Aquila. It has a site of its own, [offgrid.olografix.org](https://offgrid.olografix.org/) (in Italian), with the state of the network, a guide to connecting and the tools we wrote to use it.
 
 ## How to participate
 
@@ -28,6 +31,7 @@ No expertise is required. The project is open to everyone and there are several 
 
 ## Resources
 
+- [The Reticulum network's site](https://offgrid.olografix.org/) (in Italian)
 - [LoRA knowledge base](https://kb.olografix.org/it/lora/home)
 - [Recommended hardware](https://kb.olografix.org/it/lora/hardware)
 - [Meshtastic guide](https://kb.olografix.org/it/lora/meshtastic)

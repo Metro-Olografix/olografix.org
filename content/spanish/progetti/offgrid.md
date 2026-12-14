@@ -2,6 +2,7 @@
 title: "Abruzzo Off-Grid"
 subtitle: "Comunicaciones off-grid para comunidades resilientes"
 date: 2026-01-01
+footerUrl: "https://offgrid.olografix.org/"
 ---
 
 <!-- FM:Snippet:Start data:{"id":"Positioned image","fields":[{"name":"mediaUrl","value":"/images/opt/lora-1280.webp"},{"name":"alt","value":"Una antena sobre un poste con un pequeño dispositivo de radio, en una azotea con el mar y las nubes al fondo"},{"name":"positionClass","value":"w-full mb-4 md:float-right md:w-auto md:ml-4"},{"name":"sizeClass","value":"md:w-48"}]} -->
@@ -14,7 +15,9 @@ LoRA (Long Range) es una tecnología de radio de bajo consumo que permite transm
 
 Metro Olografix está construyendo una red LoRA experimental en Abruzzo, partiendo del área Pescara-Chieti. El proyecto nace del mismo espíritu que en los años 90 nos llevó a construir las primeras BBS y las primeras redes comunitarias de Internet en la región: la convicción de que las comunidades deben poder comunicarse de forma independiente, y que la mejor manera de entender una tecnología es poner las manos en ella.
 
-La red utiliza el protocolo de código abierto Meshtastic y cuenta actualmente con varios nodos activos entre Pescara, Chieti y la costa adriática, con pruebas en curso hacia las zonas del interior. En paralelo estamos explorando Reticulum, un protocolo de nueva generación con cifrado nativo, como posible evolución futura.
+La red utiliza el protocolo de código abierto Meshtastic y cuenta actualmente con varios nodos activos entre Pescara, Chieti y la costa adriática, con pruebas en curso hacia las zonas del interior.
+
+Junto a ella está creciendo una red Reticulum, un protocolo con cifrado nativo. Ya está abierta por radio en Pescara y L'Aquila y tiene su propio sitio, [offgrid.olografix.org](https://offgrid.olografix.org/) (en italiano): allí están el estado de la red, la guía para conectarse y las herramientas que hemos escrito para usarla.
 
 ## Cómo participar
 
@@ -28,6 +31,7 @@ No hace falta ser experto. El proyecto está abierto a cualquier persona y hay v
 
 ## Recursos
 
+- [El sitio de la red Reticulum](https://offgrid.olografix.org/) (en italiano)
 - [Base de conocimientos LoRA](https://kb.olografix.org/it/lora/home)
 - [Hardware recomendado](https://kb.olografix.org/it/lora/hardware)
 - [Guía Meshtastic](https://kb.olografix.org/it/lora/meshtastic)

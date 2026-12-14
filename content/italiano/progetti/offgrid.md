@@ -2,6 +2,7 @@
 title: "Abruzzo Off-Grid"
 subtitle: "Comunicazioni off-grid per comunità resilienti"
 date: 2026-01-01
+footerUrl: "https://offgrid.olografix.org/"
 ---
 
 <!-- FM:Snippet:Start data:{"id":"Positioned image","fields":[{"name":"mediaUrl","value":"/images/opt/lora-1280.webp"},{"name":"alt","value":"Un'antenna su un palo con un piccolo dispositivo radio, sul tetto di un edificio con il mare e le nuvole sullo sfondo"},{"name":"positionClass","value":"w-full mb-4 md:float-right md:w-auto md:ml-4"},{"name":"sizeClass","value":"md:w-48"}]} -->
@@ -14,7 +15,9 @@ LoRA (Long Range) è una tecnologia radio a basso consumo che permette di trasme
 
 Metro Olografix sta costruendo una rete LoRA sperimentale in Abruzzo, partendo dall'area Pescara-Chieti. Il progetto nasce dallo stesso spirito che negli anni '90 ci portò a costruire le prime BBS e le prime reti Internet comunitarie nella regione: la convinzione che le comunità debbano poter comunicare in modo indipendente, e che il modo migliore per capire una tecnologia sia metterci le mani sopra.
 
-La rete utilizza il protocollo open source Meshtastic e conta attualmente diversi nodi attivi tra Pescara, Chieti e la costa adriatica, con test in corso verso le aree interne. In parallelo stiamo esplorando Reticulum, un protocollo di nuova generazione con crittografia nativa, come possibile evoluzione futura.
+La rete utilizza il protocollo open source Meshtastic e conta attualmente diversi nodi attivi tra Pescara, Chieti e la costa adriatica, con test in corso verso le aree interne.
+
+Accanto a quella sta crescendo una rete Reticulum, un protocollo con crittografia nativa. È già aperta via radio a Pescara e a L'Aquila e ha un sito tutto suo, [offgrid.olografix.org](https://offgrid.olografix.org/): lì ci sono lo stato della rete, la guida per collegarsi e gli strumenti che abbiamo scritto per usarla.
 
 ## Come partecipare
 
@@ -28,6 +31,7 @@ Non serve essere esperti. Il progetto è aperto a chiunque e ci sono diversi mod
 
 ## Risorse
 
+- [Il sito della rete Reticulum](https://offgrid.olografix.org/)
 - [Knowledge base LoRA](https://kb.olografix.org/it/lora/home)
 - [Hardware consigliato](https://kb.olografix.org/it/lora/hardware)
 - [Guida Meshtastic](https://kb.olografix.org/it/lora/meshtastic)
