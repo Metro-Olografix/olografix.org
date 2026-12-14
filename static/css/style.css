@@ -377,6 +377,10 @@ main{flex:1;display:block}
 .prose th,.prose td{text-align:left;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
 .prose th{font-family:var(--sans);font-size:.72rem;font-weight:400;text-transform:uppercase;letter-spacing:.08em;color:var(--w4)}
 .prose img{max-width:100%;height:auto;margin:0 0 1.25rem;border-radius:0;box-shadow:none}
+/* a drawing set in the text (the offgrid-sezione shortcode): full measure, caption in the meta size */
+.prose figure{margin:2.2em 0}
+.prose figure svg{display:block;width:100%;height:auto;overflow:visible}
+.prose figcaption{margin-top:.75rem;font-size:.78rem;line-height:1.6;color:var(--w3)}
 .prose::after{content:"";display:table;clear:both}
 /* utility classes that existing content embeds (formerly Tailwind) */
 .prose img.w-full{width:100%}
