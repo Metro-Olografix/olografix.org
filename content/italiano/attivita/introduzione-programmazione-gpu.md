@@ -20,7 +20,7 @@ A seguire, un tutorial su CUDA in cui impariamo tutta la base del modello di pro
 
 ### Chi è Isazi
 
-Alessio 'Isazi' Sclocco insegna programmazione su GPU da 15 anni. Ha un dottorato in informatica, preso alla Vrije Universiteit di Amsterdam con una tesi su come accelerare la radioastronomia, e oggi è research software engineer al Netherlands eScience Center.
+Alessio 'Isazi' Sclocco insegna programmazione su GPU da 15 anni. Ha un dottorato in informatica, presso alla Vrije Universiteit di Amsterdam con una tesi su come accelerare la radioastronomia, e oggi è research software engineer al Netherlands eScience Center.
 
 Le GPU le ha usate per cose molto diverse: dare la caccia ai lampi radio veloci con il radiotelescopio di Westerbork, simulare meteo e clima, ricostruire risonanze magnetiche in tempo reale, seguire il comportamento degli insetti sociali. È tra gli autori della rassegna [Optimization Techniques for GPU Programming](https://doi.org/10.1145/3570638). Lo trovi su [GitHub](https://github.com/isazi) e sul [suo sito](http://alessio.sclocco.eu).
 
